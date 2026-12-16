@@ -21,6 +21,7 @@ The frontmatter describes metadata such as the skill name, description, compatib
 | --- | --- | --- |
 | Azure DevOps project setup | [`skills/azure-devops-project-setup/SKILL.md`](skills/azure-devops-project-setup/SKILL.md) | Asks project-specific questions, proposes defaults, and applies and verifies approved Azure DevOps settings. |
 | Generate AGENTS.md | [`skills/generate-agents-md/SKILL.md`](skills/generate-agents-md/SKILL.md) | Creates or improves a project-specific `AGENTS.md` file for AI coding agents. |
+| Generate project docs | [`skills/generate-project-docs/SKILL.md`](skills/generate-project-docs/SKILL.md) | Creates or updates project documentation for contributors and maintainers using evidence from the repository. |
 
 ### Automatization/Workflows
 
