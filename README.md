@@ -27,6 +27,7 @@ The frontmatter describes metadata such as the skill name, description, compatib
 | Skill | Path | Description |
 | --- | --- | --- |
 | Backlog monitor | [`skills/backlog-monitor/SKILL.md`](skills/backlog-monitor/SKILL.md) | Monitors project backlog changes, implements features and bug fixes, and tracks PRs and delivery across GitHub, GitLab, Azure DevOps, Linear, and other providers. |
+| Generate tests | [`skills/generate-tests/SKILL.md`](skills/generate-tests/SKILL.md) | Adds or updates automated tests for behavior changes and bug fixes using the project's existing test conventions. |
 | uier monitor | [`skills/uier-monitor/SKILL.md`](skills/uier-monitor/SKILL.md) | Triages website feedback, coordinates fixes and PRs, tracks deployment, and reports back in uier. [Installation and usage](skills/uier-monitor/README.md). |
 | uier monitor script | [`skills/uier-monitor-script/SKILL.md`](skills/uier-monitor-script/SKILL.md) | Optional helper recovery for uier monitor installations that omit script files. |
 
